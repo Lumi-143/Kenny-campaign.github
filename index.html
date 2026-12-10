@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kenneth Guerrero for Mayor</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #142743;
+      --gold: #f2bd50;
+      --paper: #fffaf0;
+      --ink: #202a35;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.6 system-ui, sans-serif;
+    }
+
+    header {
+      padding: 1rem 6vw;
+      color: white;
+      background: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    header a { color: white; text-decoration: none; }
+
+    .badge {
+      display: inline-block;
+      padding: .3rem .65rem;
+      border: 1px solid currentColor;
+      border-radius: 999px;
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+
+    main { max-width: 1000px; margin: auto; padding: 4rem 6vw; }
+
+    .hero {
+      padding: clamp(2rem, 7vw, 5rem);
+      border-radius: 1.5rem;
+      background: var(--navy);
+      color: white;
+    }
+
+    .hero h1 {
+      max-width: 750px;
+      margin: 1rem 0;
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      line-height: 1.02;
+    }
+
+    .hero p { max-width: 620px; font-size: 1.15rem; }
+
+    .button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: .85rem 1.2rem;
+      border: 0;
+      border-radius: .6rem;
+      background: var(--gold);
+      color: var(--navy);
+      font: inherit;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    section { padding: 2rem 0; }
+    .note { color: #4a5562; font-size: .95rem; }
+    footer { padding: 2rem 6vw; background: #e9e3d6; }
+
+    #support-message { min-height: 1.5em; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#"><strong>Kenneth Guerrero</strong> <span aria-hidden="true">|</span> Mayor</a>
+    <span class="badge">UNOFFICIAL CAMPAIGN PAGE</span>
+  </header>
+
+  <main>
+    <div class="hero">
+      <span class="badge">SAN BERNARDINO, CALIFORNIA</span>
+      <h1>Kenneth Guerrero for Mayor</h1>
+      <p>
+        A community-focused campaign page for sharing Kenneth Guerrero’s
+        candidacy and inviting neighbors to learn more.
+      </p>
+      <button class="button" id="support-button" type="button">Show support</button>
+      <p id="support-message" aria-live="polite"></p>
+      <p class="note">
+        This button is for demonstration only. It does not cast, register,
+        or count a vote.
+      </p>
+    </div>
+
+    <section>
+      <h2>Get involved</h2>
+      <p>
+        Add your campaign priorities, biography, event details, and contact
+        information here. Make sure anything you publish is accurate and
+        clearly identifies who operates this page.
+      </p>
+    </section>
+
+    <section>
+      <h2>Important voting information</h2>
+      <p>
+        This is not an official election website and cannot accept votes.
+        For voter registration, polling places, ballots, and official election
+        information, use the San Bernardino County Registrar of Voters website.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Paid for by:</strong> Add the applicable campaign committee or
+    sponsorship disclosure here before publishing.
+  </footer>
+
+  <script>
+    document.querySelector("#support-button").addEventListener("click", () => {
+      document.querySelector("#support-message").textContent =
+        "Thanks for showing your support! No information was submitted.";
+    });
+  </script>
+</body>
+</html>
